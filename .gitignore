@@ -1,0 +1,6 @@
+kit/
+kit.tar.gz
+progress.md
+__pycache__/
+output/
+entry.txt
